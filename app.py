@@ -44,7 +44,7 @@ def move():
     movelist= []
     pirate_token= (input("what pokemon do you want to see the possible moves they can learn-"))
     for pokemon in data:
-         if pokemon["name"]== pirate_token:
+         if pokemon["name"]== pirate_token:     #for some reason when this line runs it does not stop when the pirate token and pokemon name are the same
               og_pokemon_not_move==pokemon["type"]
               break
     for move in poke_moves:
